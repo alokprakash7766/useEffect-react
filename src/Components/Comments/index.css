@@ -1,0 +1,44 @@
+.commentsBody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.commentName {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  text-transform: capitalize;
+  font-size: 24px;
+  margin-top: 5px;
+  font-weight: bold;
+  width: 100%;
+  border-bottom: 1px solid black;
+}
+.commentHeading {
+            margin-top: 3%;
+            
+  font-size: 36px;
+  color: rgb(38, 104, 104);
+}
+.comments {
+      margin-top: 10%;
+  border: 1px solid rgb(211, 207, 207);
+  border-radius: 15px;
+  text-align: start;
+  text-transform: capitalize;
+  padding: 15px;
+  height: 420px;
+  box-shadow: 0px 0px 10px black;
+  transition: transform 0.3s ease;
+}
+.comments:hover {
+  transform: scale(1.05);
+}
+.commBody {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: 18px;
+  color: rgb(159, 148, 148);
+  padding: 10px;
+}
